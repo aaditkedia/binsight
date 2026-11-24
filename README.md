@@ -2,6 +2,8 @@
 
 **Stop recycling contamination at the bin.** BinSight puts a QR code on every bin. One phone photo tells a person which bin an item goes in under *local* rules, and the AI runs entirely on their phone. Every scan and every bin audit then feeds a dashboard that shows a building which mistakes to fix, prints a smart sign aimed at exactly those mistakes, and proves with before/after audits whether the contamination rate dropped.
 
+**Live:** https://binsight-virid.vercel.app · demo dashboard: https://binsight-virid.vercel.app/s/demo-wiley?k=demo
+
 Built for **Arbiter Hacks V1, Theme Track: Rethinking Waste**.
 
 ## What it does

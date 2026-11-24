@@ -79,7 +79,7 @@ function Result({ res, pack, ctx, onPick, logged }: { res: Res; pack: string; ct
       {wrong && <div className="alert"><b>Not this bin.</b> {nearby ? <>Use <u>{nearby.label}</u> instead.</> : <>It goes in {r.bin.name}.</>}</div>}
       {right && <div className="ok">✓ Right bin. Go ahead.</div>}
       <div className="dest" style={{ background: r.bin.color }}><small>GOES IN</small><b>{r.bin.name}</b></div>
-      <p className="tip">{it.tip}</p>{r.note && <p className="tip note">{r.note}</p>}
+      {r.note ? <p className="tip note">{r.note}</p> : <p className="tip">{it.tip}</p>}
       {res.chosen === 'battery' && <p className="hazard">⚠ Fire risk: crushed lithium batteries ignite in trucks and sorting plants. Never bin them.</p>}
       {co2 > 0 && <p className="small muted">Sorting this right avoids about {co2 < 1 ? co2.toFixed(2) : co2.toFixed(0)} g CO₂e versus landfill (EPA WARM estimate).</p>}
       {res.source !== 'search' && <details className="small"><summary>Not right? Pick the item</summary><div className="chips">{res.ranked.slice(1, 7).map(x => <button key={x.key} className="ghost small" onClick={() => onPick(x.key)}>{ITEM[x.key].name}</button>)}</div></details>}
