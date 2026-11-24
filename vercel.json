@@ -1,0 +1,3 @@
+{ "rewrites": [{ "source": "/((?!api/|assets/|samples/|hero|favicon|label-embeds|eval-trashnet).*)", "destination": "/index.html" }],
+  "headers": [{ "source": "/(.*)", "headers": [{ "key": "X-Frame-Options", "value": "DENY" }, { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }, { "key": "X-Content-Type-Options", "value": "nosniff" }, { "key": "Permissions-Policy", "value": "camera=(self)" }] },
+    { "source": "/label-embeds.json", "headers": [{ "key": "Cache-Control", "value": "public, max-age=86400" }] }] }

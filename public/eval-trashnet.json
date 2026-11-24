@@ -1,0 +1,68 @@
+{
+ "dataset": "TrashNet (dataset-resized)",
+ "images": 2527,
+ "accuracy": 0.7871,
+ "accuracyMaterialVote": 0.7851,
+ "recyclableVsTrashAccuracy": 0.8346,
+ "perClass": {
+  "cardboard": 0.893,
+  "glass": 0.768,
+  "metal": 0.839,
+  "paper": 0.712,
+  "plastic": 0.826,
+  "trash": 0.577
+ },
+ "confusion": {
+  "cardboard": {
+   "cardboard": 360,
+   "glass": 1,
+   "metal": 3,
+   "paper": 27,
+   "plastic": 5,
+   "trash": 7
+  },
+  "glass": {
+   "cardboard": 0,
+   "glass": 385,
+   "metal": 30,
+   "paper": 2,
+   "plastic": 79,
+   "trash": 5
+  },
+  "metal": {
+   "cardboard": 0,
+   "glass": 20,
+   "metal": 344,
+   "paper": 10,
+   "plastic": 9,
+   "trash": 27
+  },
+  "paper": {
+   "cardboard": 52,
+   "glass": 0,
+   "metal": 12,
+   "paper": 423,
+   "plastic": 9,
+   "trash": 98
+  },
+  "plastic": {
+   "cardboard": 1,
+   "glass": 15,
+   "metal": 22,
+   "paper": 8,
+   "plastic": 398,
+   "trash": 38
+  },
+  "trash": {
+   "cardboard": 2,
+   "glass": 0,
+   "metal": 12,
+   "paper": 30,
+   "plastic": 14,
+   "trash": 79
+  }
+ },
+ "msPerImageNodeCPU": 54.8,
+ "model": "Xenova/mobileclip_s0 (fp16 vision, 22.9 MB)",
+ "note": "Zero-shot: no TrashNet images used for training or prompt tuning."
+}
